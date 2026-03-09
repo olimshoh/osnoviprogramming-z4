@@ -1,0 +1,16 @@
+namespace osnoviprogramming_z4
+{
+    internal static class Program
+    {
+        /// <summary>
+        ///  The main entry point for the application.
+        /// </summary>
+        [STAThread]
+        static void Main()
+        {
+
+            ApplicationConfiguration.Initialize();
+            Application.Run(new ArrayProcessing.Form1());
+        }
+    }
+}
